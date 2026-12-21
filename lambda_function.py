@@ -141,8 +141,6 @@ def lambda_handler(event, context):
 # AWS Lambda ignores this block entirely.
 # ============================================================
 if __name__ == "__main__":
-    # Temporarily set the API key for local testing
-    os.environ["OPENAQ_API_KEY"] = "edb86102210b25ea2334e714e43249dc5c01a1a6d6cc897872afba04d4718d70"
 
     response = lambda_handler({}, {})
     print("\nFinal response:")
